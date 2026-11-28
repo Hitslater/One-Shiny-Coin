@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="coin_primary_blue">#2563EB</color>
+    <color name="coin_primary_blue_dark">#1D4ED8</color>
+    <color name="coin_background_dark">#090D16</color>
+    <color name="coin_surface_dark">#131B2E</color>
+    <color name="coin_surface_white">#FFFFFF</color>
+    <color name="coin_text_primary">#0F172A</color>
+</resources>

@@ -1,0 +1,22 @@
+# Gradle & Build outputs
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local machine paths (Android SDK)
+local.properties
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.DS_Store
+Thumbs.db
+
+# Keystores & secrets
+*.jks
+*.keystore
